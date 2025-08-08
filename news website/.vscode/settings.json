@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "*.cpp": "cpp",
+        "vector": "cpp",
+        "cmath": "cpp"
+    }
+}
